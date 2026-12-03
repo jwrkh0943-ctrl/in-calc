@@ -54,7 +54,7 @@
     {"@type":"Question","name":"Is the new regime compulsory?","acceptedAnswer":{"@type":"Answer","text":"It is the default regime under section 202. A salaried taxpayer can opt out through their employer's declaration each year, and a taxpayer with business or professional income can opt out but may switch back to the default regime only once. If you do nothing, you are taxed under the default regime."}},
     {"@type":"Question","name":"How does the section 156 rebate work in the new regime?","acceptedAnswer":{"@type":"Answer","text":"A resident individual whose total income does not exceed ₹12,00,000 gets a rebate of up to ₹60,000, which wipes out the tax. For income slightly above ₹12,00,000, marginal relief limits the tax to the amount by which income exceeds ₹12,00,000. With the ₹75,000 standard deduction, a salary of up to ₹12,75,000 attracts no tax."}},
     {"@type":"Question","name":"Why is the old-regime rebate different?","acceptedAnswer":{"@type":"Answer","text":"Under the opt-out (old) regime the rebate under section 156(1) is capped at ₹12,500 and applies only while total income is ₹5,00,000 or less. There is no marginal relief above ₹5,00,000, so crossing that line by one rupee can cost you the whole ₹12,500."}},
-    {"@type":"Question","name":"Which deductions survive in the new regime?","acceptedAnswer":{"@type":"Answer","text":"The standard deduction of ₹75,000 under section 19, the deduction for tax on employment (professional tax), and the employer's NPS contribution under section 124 (up to 14% of basic salary). Chapter VI-A items such as 80C, 80D, 80CCD(1B), HRA exemption, LTA and home-loan interest are not available in the default regime."}},
+    {"@type":"Question","name":"Which deductions survive in the new regime?","acceptedAnswer":{"@type":"Answer","text":"The standard deduction of ₹75,000 under section 19 and the employer's NPS contribution under section 124 (up to 14% of basic salary). Professional tax is excluded by section 202(2)(a)(iv), and the Chapter VIII items — 80C, 80D, 80CCD(1B), the HRA exemption, LTA and home-loan interest — are not available in the default regime."}},
     {"@type":"Question","name":"How high can surcharge go in 2026-27?","acceptedAnswer":{"@type":"Answer","text":"Surcharge starts above ₹50 lakh of total income at 10%, rises to 15% above ₹1 crore and 25% above ₹2 crore. Above ₹5 crore the opt-out regime charges 37%, while the default regime is capped at 25%. Marginal relief applies at each threshold, and 4% health and education cess is charged on tax plus surcharge."}},
     {"@type":"Question","name":"Does this calculator handle capital gains or business income?","acceptedAnswer":{"@type":"Answer","text":"No. It models salary, pension and other income taxed at the normal slab rates. Special-rate income such as listed-equity capital gains (section 196 for short-term and section 198 for long-term), lottery winnings and presumptive business income (section 58) is taxed separately and is outside this calculator."}}
   ]
@@ -161,17 +161,18 @@
         </details>
 
         <details class="adv">
-          <summary>Allowed in both regimes</summary>
+          <summary>Employer NPS (and professional tax)</summary>
           <div class="field">
-            <label for="pt">Professional tax <span class="hint">tax on employment, section 19</span></label>
+            <label for="pt">Professional tax <span class="hint">opt-out regime only — section 19 table item 1</span></label>
             <div class="input-row"><input id="pt" type="number" inputmode="numeric" min="0" step="100" value="2400"><span class="unit">₹</span></div>
+            <div class="field-note">The default regime disallows professional tax under section 202(2)(a)(iv).</div>
           </div>
           <div class="field">
-            <label for="nps">Employer NPS contribution <span class="hint">section 124 — up to 14% of basic in the default regime</span></label>
+            <label for="nps">Employer NPS contribution <span class="hint">section 124 — 14% of basic in the default regime, 10% for a private employer in the opt-out regime</span></label>
             <div class="input-row"><input id="nps" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹</span></div>
           </div>
           <div class="field">
-            <label for="basic">Basic salary <span class="hint">used only to cap employer NPS</span></label>
+            <label for="basic">Basic salary <span class="hint">used only to cap employer NPS (14% / 10%)</span></label>
             <div class="input-row"><input id="basic" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹ / year</span></div>
           </div>
         </details>
@@ -261,13 +262,13 @@ Tax payable = ₹0</div>
           <thead><tr><th>Deduction</th><th>Section (2025 Act)</th><th class="r">Cap used here</th></tr></thead>
           <tbody>
             <tr><td>Standard deduction, salary</td><td>s 19</td><td class="r">₹50,000 (₹75,000 default regime)</td></tr>
-            <tr><td>Professional tax</td><td>s 19</td><td class="r">As entered</td></tr>
-            <tr><td>HRA exemption</td><td>s 11 read with Rule</td><td class="r">As entered</td></tr>
+            <tr><td>Professional tax</td><td>s 19, table item 1</td><td class="r">As entered (opt-out only)</td></tr>
+            <tr><td>HRA exemption</td><td>s 11 + Schedule III item 11 / Rule 279</td><td class="r">As entered</td></tr>
             <tr><td>80C — PF, PPF, ELSS, life insurance, tuition</td><td>s 123</td><td class="r">₹1,50,000</td></tr>
             <tr><td>80D — health insurance</td><td>s 126</td><td class="r">₹1,00,000</td></tr>
-            <tr><td>80CCD(1B) — own NPS</td><td>s 124</td><td class="r">₹50,000</td></tr>
+            <tr><td>80CCD(1B) — own NPS</td><td>s 124(3)</td><td class="r">₹50,000</td></tr>
             <tr><td>Home-loan interest, self-occupied</td><td>s 22</td><td class="r">₹2,00,000</td></tr>
-            <tr><td>Employer NPS</td><td>s 124</td><td class="r">14% of basic (both regimes)</td></tr>
+            <tr><td>Employer NPS</td><td>s 124(1), 124(2)</td><td class="r">14% of basic (default); 10% private / 14% government (opt-out)</td></tr>
           </tbody>
         </table>
       </div>
@@ -297,7 +298,7 @@ Tax payable = ₹0</div>
     <details><summary>My employer's payroll still says "115BAC". Which is right?</summary><p>Both. The provision is now section 202 of the Income-tax Act, 2025; 115BAC was its number in the 1961 Act, which was repealed on 1 April 2026. Payroll software and Form 16 often keep the old label for one more cycle. The numbers that matter — slabs, rebate, standard deduction — are the same in the Finance Act, 2026.</p></details>
     <details><summary>I have business income. Can I keep switching regimes?</summary><p>No. A taxpayer with business or professional income can opt out of the default regime, but can return to the default regime only once. Salaried taxpayers without business income choose every year through the employer declaration, and can change their mind in the return.</p></details>
     <details><summary>Is the ₹75,000 standard deduction available to pensioners?</summary><p>Yes. Section 19 applies it to salary and pension income computed under the default regime, capped at the amount of that income.</p></details>
-    <details><summary>Why is my tax higher than my colleague's at the same salary?</summary><p>Usually the state of professional tax, the basic-salary share that caps employer NPS, or a declaration you have not submitted. The default regime does not care about 80C or HRA, so a colleague with a large home loan and PF may still pay more than you unless they opt out.</p></details>
+    <details><summary>Why is my tax higher than my colleague's at the same salary?</summary><p>Usually the basic-salary share that caps employer NPS, a state professional tax in the opt-out regime, or a declaration you have not submitted. The default regime does not care about 80C or HRA, so a colleague with a large home loan and PF may still pay more than you unless they opt out.</p></details>
     <details><summary>Does the ₹12,00,000 rebate apply to capital gains?</summary><p>No. The rebate is limited to tax on income taxed at the section 202 rates. Tax on special-rate income — listed-equity gains under sections 196 and 198, for example — is not covered, and this calculator does not model it.</p></details>
     <details><summary>What about the 4% cess?</summary><p>Health and education cess of 4% is charged on income tax plus surcharge, after rebate and marginal relief. Every total on this page includes it.</p></details>
     <details><summary>Is this tax advice?</summary><p>No. It is a calculator built from the published Act and the Finance Act, 2026. Your assessing officer's computation, and any special-rate income or losses you have, can change the result.</p></details>
@@ -432,11 +433,11 @@ Tax payable = ₹0</div>
       var other = Math.max(0, inp.other || 0);
       var std = 0;
       if (inp.salaried) std = Math.min(salary, regime === 'new' ? 75000 : 50000);
-      var pt = inp.salaried ? Math.min(Math.max(0, inp.pt || 0), 2500) : 0;
+      var pt = (inp.salaried && regime === 'old') ? Math.min(Math.max(0, inp.pt || 0), 2500) : 0;
       var salaryAfterStd = Math.max(0, salary - std - pt);
 
       var ded = 0;
-      var npsCap = inp.basic > 0 ? inp.basic * 0.14 : Infinity;
+      var npsCap = inp.basic > 0 ? inp.basic * (regime === 'new' ? 0.14 : 0.10) : Infinity;
       ded += Math.min(Math.max(0, inp.nps || 0), npsCap);
       if (regime === 'old') {
         ded += Math.min(Math.max(0, inp.c80c || 0), 150000);
