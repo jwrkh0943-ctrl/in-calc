@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-site="in">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Income-tax Act 2025 calculator (FY 2026-27): old regime vs new regime tax in rupees</title>
+<meta name="description" content="Compare tax under the Income-tax Act, 2025 for tax year 2026-27: new-regime slabs, the ₹60,000 rebate with marginal relief, the ₹75,000 standard deduction, surcharge and 4% cess against the old regime with 80C, 80D, HRA and home-loan interest. Free, browser-only, no sign-up.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/in-calc/">
+<link rel="alternate" hreflang="en-IN" href="https://jwrkh0943-ctrl.github.io/in-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#8a3324">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaxYear Lab IN">
+<meta property="og:title" content="Income-tax Act 2025 calculator: old regime vs new regime for FY 2026-27">
+<meta property="og:description" content="From 1 April 2026 the Income-tax Act, 2025 governs your salary. Here is the exact tax under the default regime (s 202) and under the opt-out regime, including the ₹60,000 rebate, marginal relief, surcharge and cess.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/in-calc/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238a3324'/%3E%3Ctext x='32' y='44' font-size='26' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Income-tax Act 2025 old vs new regime calculator (India, tax year 2026-27)",
+  "url":"https://jwrkh0943-ctrl.github.io/in-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":"en-IN",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},
+  "description":"Calculates income tax for tax year 2026-27 under the Income-tax Act, 2025: the default new regime in section 202, the opt-out old regime, rebate under section 156 with marginal relief, the standard deduction in section 19, surcharge caps and 4% health and education cess.",
+  "featureList":["New regime slabs for tax year 2026-27 (0-4L nil to above 24L at 30%)","Section 156 rebate up to 60,000 with marginal relief above 12,00,000","Old regime slabs by age with 80C, 80D, 80CCD(1B), HRA and home-loan interest","Employer NPS deduction allowed in both regimes","Surcharge 10/15/25/37% with marginal relief, capped at 25% in the new regime","4% cess, effective rate and monthly in-hand"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"TaxYear Lab IN","item":"https://jwrkh0943-ctrl.github.io/in-calc/"},
+    {"@type":"ListItem","position":2,"name":"Income-tax Act 2025 old vs new regime calculator","item":"https://jwrkh0943-ctrl.github.io/in-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Which law applies to income earned in 2026-27?","acceptedAnswer":{"@type":"Answer","text":"The Income-tax Act, 2025 (Act 30 of 2025) came into force on 1 April 2026 and repealed the Income-tax Act, 1961. Tax year 2026-27 runs from 1 April 2026 to 31 March 2027 and is the first year assessed under the new Act, with the rates and limits set by the Finance Act, 2026. The old section numbers still appear in payroll software, so this calculator shows both sets."}},
+    {"@type":"Question","name":"What are the new-regime slabs for tax year 2026-27?","acceptedAnswer":{"@type":"Answer","text":"Up to ₹4,00,000 nil; ₹4,00,001 to ₹8,00,000 at 5%; ₹8,00,001 to ₹12,00,000 at 10%; ₹12,00,001 to ₹16,00,000 at 15%; ₹16,00,001 to ₹20,00,000 at 20%; ₹20,00,001 to ₹24,00,000 at 25%; above ₹24,00,000 at 30%. The Finance Act, 2026 kept these slabs unchanged from the previous year."}},
+    {"@type":"Question","name":"Is the new regime compulsory?","acceptedAnswer":{"@type":"Answer","text":"It is the default regime under section 202. A salaried taxpayer can opt out through their employer's declaration each year, and a taxpayer with business or professional income can opt out but may switch back to the default regime only once. If you do nothing, you are taxed under the default regime."}},
+    {"@type":"Question","name":"How does the section 156 rebate work in the new regime?","acceptedAnswer":{"@type":"Answer","text":"A resident individual whose total income does not exceed ₹12,00,000 gets a rebate of up to ₹60,000, which wipes out the tax. For income slightly above ₹12,00,000, marginal relief limits the tax to the amount by which income exceeds ₹12,00,000. With the ₹75,000 standard deduction, a salary of up to ₹12,75,000 attracts no tax."}},
+    {"@type":"Question","name":"Why is the old-regime rebate different?","acceptedAnswer":{"@type":"Answer","text":"Under the opt-out (old) regime the rebate under section 156(1) is capped at ₹12,500 and applies only while total income is ₹5,00,000 or less. There is no marginal relief above ₹5,00,000, so crossing that line by one rupee can cost you the whole ₹12,500."}},
+    {"@type":"Question","name":"Which deductions survive in the new regime?","acceptedAnswer":{"@type":"Answer","text":"The standard deduction of ₹75,000 under section 19, the deduction for tax on employment (professional tax), and the employer's NPS contribution under section 124 (up to 14% of basic salary). Chapter VI-A items such as 80C, 80D, 80CCD(1B), HRA exemption, LTA and home-loan interest are not available in the default regime."}},
+    {"@type":"Question","name":"How high can surcharge go in 2026-27?","acceptedAnswer":{"@type":"Answer","text":"Surcharge starts above ₹50 lakh of total income at 10%, rises to 15% above ₹1 crore and 25% above ₹2 crore. Above ₹5 crore the opt-out regime charges 37%, while the default regime is capped at 25%. Marginal relief applies at each threshold, and 4% health and education cess is charged on tax plus surcharge."}},
+    {"@type":"Question","name":"Does this calculator handle capital gains or business income?","acceptedAnswer":{"@type":"Answer","text":"No. It models salary, pension and other income taxed at the normal slab rates. Special-rate income such as listed-equity capital gains (section 196 for short-term and section 198 for long-term), lottery winnings and presumptive business income (section 58) is taxed separately and is outside this calculator."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">₹</span><span class="full">TaxYear Lab IN</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#calc" aria-current="page">Calculator</a>
+      <a href="#slabs" class="opt">Slabs</a>
+      <a href="#deductions" class="opt">Deductions</a>
+      <a href="#faq">FAQ</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>Tax year 2026-27 · Income-tax Act, 2025</span>
+    <h1>The new tax law is live. Here is what it actually costs you in <span class="hl">2026-27</span>.</h1>
+    <p class="lede">From 1 April 2026 your salary is taxed under the <b>Income-tax Act, 2025</b>, not the 1961 Act. Enter your salary and deductions once and see the default regime (section 202) and the opt-out regime side by side — rebate, marginal relief, surcharge and cess included.</p>
+    <div class="hero-meta">
+      <span>✅ Rates checked 4 December 2026</span>
+      <span>🔒 Runs in your browser — no data leaves the page</span>
+      <span>₹ Indian numbering (lakh / crore)</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answer" aria-live="polite">
+    <div class="big"><small>Better regime for you</small><span id="ansRegime">—</span></div>
+    <div class="txt" id="ansText">Enter your income to compare the two regimes.</div>
+  </div>
+
+  <section class="section" id="calc">
+    <h2>Old regime vs new regime, to the rupee</h2>
+    <p class="sub">Salary, pension and other income taxed at slab rates. Figures are for tax year 2026-27 (1 April 2026 – 31 March 2027).</p>
+
+    <div class="calc-wrap">
+      <div class="card calc-card">
+        <h2>Your numbers</h2>
+        <p class="calc-sub">Annual amounts in rupees. Leave a field at 0 if it does not apply.</p>
+
+        <div class="field">
+          <label for="salary">Gross salary / pension <span class="hint">before standard deduction</span></label>
+          <div class="input-row"><input id="salary" type="number" inputmode="numeric" min="0" step="1000" value="1800000"><span class="unit">₹ / year</span></div>
+          <div class="chips" data-target="salary">
+            <button class="chip" data-v="800000" type="button">₹8 L</button>
+            <button class="chip" data-v="1275000" type="button">₹12.75 L</button>
+            <button class="chip" data-v="1800000" type="button">₹18 L</button>
+            <button class="chip" data-v="3000000" type="button">₹30 L</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="other">Other income <span class="hint">interest, rent, freelance — slab rates</span></label>
+          <div class="input-row"><input id="other" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹ / year</span></div>
+        </div>
+
+        <div class="field">
+          <label for="age">Age on 31 March 2027</label>
+          <div class="input-row"><select id="age">
+            <option value="under60">Below 60</option>
+            <option value="60to79">60 to 79 (senior citizen)</option>
+            <option value="80plus">80 or above (super senior)</option>
+          </select></div>
+          <div class="field-note">The higher exemption limits apply only to the opt-out regime.</div>
+        </div>
+
+        <label class="check" for="salaried"><input id="salaried" type="checkbox" checked><span>I am salaried or a pensioner<small>Adds the standard deduction — ₹75,000 in the default regime, ₹50,000 in the opt-out regime.</small></span></label>
+
+        <details class="adv" open>
+          <summary>Opt-out regime deductions (80C, 80D, HRA…)</summary>
+          <div class="field">
+            <label for="c80c">80C <span class="hint">PF, PPF, ELSS, life insurance — cap ₹1,50,000</span></label>
+            <div class="input-row"><input id="c80c" type="number" inputmode="numeric" min="0" step="1000" value="150000"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="c80d">80D health insurance <span class="hint">self + parents — capped at ₹1,00,000 here</span></label>
+            <div class="input-row"><input id="c80d" type="number" inputmode="numeric" min="0" step="500" value="25000"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="hra">HRA exemption <span class="hint">the exempt part you already computed</span></label>
+            <div class="input-row"><input id="hra" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="homeloan">Home-loan interest, self-occupied <span class="hint">section 24(b) — cap ₹2,00,000</span></label>
+            <div class="input-row"><input id="homeloan" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="c80ccd1b">80CCD(1B) own NPS <span class="hint">cap ₹50,000</span></label>
+            <div class="input-row"><input id="c80ccd1b" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="otherded">Other deductions <span class="hint">80TTA ₹10,000, 80G, 80E, LTA…</span></label>
+            <div class="input-row"><input id="otherded" type="number" inputmode="numeric" min="0" step="1000" value="10000"><span class="unit">₹</span></div>
+          </div>
+        </details>
+
+        <details class="adv">
+          <summary>Allowed in both regimes</summary>
+          <div class="field">
+            <label for="pt">Professional tax <span class="hint">tax on employment, section 19</span></label>
+            <div class="input-row"><input id="pt" type="number" inputmode="numeric" min="0" step="100" value="2400"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="nps">Employer NPS contribution <span class="hint">section 124 — up to 14% of basic in the default regime</span></label>
+            <div class="input-row"><input id="nps" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹</span></div>
+          </div>
+          <div class="field">
+            <label for="basic">Basic salary <span class="hint">used only to cap employer NPS</span></label>
+            <div class="input-row"><input id="basic" type="number" inputmode="numeric" min="0" step="1000" value="0"><span class="unit">₹ / year</span></div>
+          </div>
+        </details>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Copy my comparison</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">Reset</button>
+        </div>
+        <p class="field-note" style="margin-top:10px">Nothing is uploaded. The numbers stay in this browser tab.</p>
+      </div>
+
+      <div class="card result-card" id="taxResult">
+        <div class="result-head">
+          <div class="rh-label">Tax you pay in 2026-27</div>
+          <div class="rh-value" id="bigTax">₹0</div>
+          <div class="rh-sub" id="bigSub">under the better regime</div>
+          <span class="rh-pill" id="bigPill">—</span>
+        </div>
+        <div class="result-body">
+          <ul class="kpis">
+            <li class="kpi"><dt>Default regime (s 202)</dt><dd id="kNew">—</dd></li>
+            <li class="kpi"><dt>Opt-out regime</dt><dd id="kOld">—</dd></li>
+            <li class="kpi"><dt>You save</dt><dd id="kSave">—</dd></li>
+          </ul>
+
+          <table class="result-tbl">
+            <thead><tr><th>Line</th><th class="r">Default (new)</th><th class="r">Opt-out (old)</th></tr></thead>
+            <tbody>
+              <tr><td>Salary after standard deduction<small id="stdNote">₹75,000 / ₹50,000</small></td><td class="r" id="rSalaryNew">—</td><td class="r" id="rSalaryOld">—</td></tr>
+              <tr><td>Deductions claimed<small>HRA, Chapter VI-A, home loan, employer NPS</small></td><td class="r" id="rDedNew">—</td><td class="r" id="rDedOld">—</td></tr>
+              <tr><td>Total income (taxable)</td><td class="r" id="rTiNew">—</td><td class="r" id="rTiOld">—</td></tr>
+              <tr><td>Tax on slabs</td><td class="r" id="rSlabNew">—</td><td class="r" id="rSlabOld">—</td></tr>
+              <tr><td>Rebate under section 156</td><td class="r" id="rRebNew">—</td><td class="r" id="rRebOld">—</td></tr>
+              <tr><td>Surcharge <small>after marginal relief</small></td><td class="r" id="rSurNew">—</td><td class="r" id="rSurOld">—</td></tr>
+              <tr><td>Cess 4%</td><td class="r" id="rCessNew">—</td><td class="r" id="rCessOld">—</td></tr>
+              <tr class="total"><td>Total tax</td><td class="r" id="rTotNew">—</td><td class="r" id="rTotOld">—</td></tr>
+              <tr><td>Effective rate on total income</td><td class="r" id="rEffNew">—</td><td class="r" id="rEffOld">—</td></tr>
+              <tr><td>Monthly in-hand <small>after tax, before other deductions</small></td><td class="r" id="rMNew">—</td><td class="r" id="rMOld">—</td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout" id="reliefNote">Marginal relief and the ₹60,000 rebate are applied automatically.</div>
+        </div>
+        <div class="result-foot"><span>Tax year 2026-27</span><span>Income-tax Act, 2025 · Finance Act, 2026</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="slabs">
+    <div class="prose">
+      <h2>The slabs that apply from 1 April 2026</h2>
+      <p>The Finance Act, 2026 left the default-regime slabs unchanged, so the amounts that worked for FY 2025-26 still work — but the legal basis is now section 202 of the Income-tax Act, 2025 rather than section 115BAC of the 1961 Act.</p>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Total income</th><th class="r">Default regime (s 202)</th><th class="r">Opt-out regime, below 60</th></tr></thead>
+          <tbody>
+            <tr><td>Up to ₹2,50,000</td><td class="r">Nil</td><td class="r">Nil</td></tr>
+            <tr><td>₹2,50,001 – ₹4,00,000</td><td class="r">Nil</td><td class="r">5%</td></tr>
+            <tr><td>₹4,00,001 – ₹5,00,000</td><td class="r">5%</td><td class="r">5%</td></tr>
+            <tr><td>₹5,00,001 – ₹8,00,000</td><td class="r">5%</td><td class="r">20%</td></tr>
+            <tr><td>₹8,00,001 – ₹10,00,000</td><td class="r">10%</td><td class="r">20%</td></tr>
+            <tr><td>₹10,00,001 – ₹12,00,000</td><td class="r">10%</td><td class="r">30%</td></tr>
+            <tr><td>₹12,00,001 – ₹16,00,000</td><td class="r">15%</td><td class="r">30%</td></tr>
+            <tr><td>₹16,00,001 – ₹20,00,000</td><td class="r">20%</td><td class="r">30%</td></tr>
+            <tr><td>₹20,00,001 – ₹24,00,000</td><td class="r">25%</td><td class="r">30%</td></tr>
+            <tr><td>Above ₹24,00,000</td><td class="r">30%</td><td class="r">30%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Opt-out exemption limit rises to ₹3,00,000 for a resident aged 60–79 and ₹5,00,000 for a resident aged 80 or above. The default regime uses the same ₹4,00,000 nil band at every age.</p>
+
+      <h3>Why ₹12,00,000 is the number everyone quotes</h3>
+      <p>The rebate in section 156(2) is up to ₹60,000 and applies while total income stays at or below ₹12,00,000. Tax on ₹12,00,000 of taxable income is ₹60,000 exactly (₹20,000 at 5% + ₹40,000 at 10%), so the rebate cancels it. Add the ₹75,000 standard deduction and a salaried taxpayer can earn ₹12,75,000 and pay nothing.</p>
+      <div class="formula">Tax on 12,00,000 = 4,00,000 × 0% + 4,00,000 × 5% + 4,00,000 × 10% = ₹60,000
+Rebate s 156(2) = min(tax, ₹60,000) = ₹60,000
+Tax payable = ₹0</div>
+      <p>Just above ₹12,00,000 the marginal relief takes over: the tax cannot exceed the income above ₹12,00,000. At ₹12,10,000 the slab tax is ₹61,500, but relief caps it at ₹10,000. The crossover ends around ₹12,70,588, after which the normal slab tax is lower than the excess.</p>
+    </div>
+  </section>
+
+  <section class="section" id="deductions">
+    <div class="prose">
+      <h2>What still works in the opt-out regime</h2>
+      <p>The old regime is only worth it if your deductions are big. The usual suspects and their caps:</p>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Deduction</th><th>Section (2025 Act)</th><th class="r">Cap used here</th></tr></thead>
+          <tbody>
+            <tr><td>Standard deduction, salary</td><td>s 19</td><td class="r">₹50,000 (₹75,000 default regime)</td></tr>
+            <tr><td>Professional tax</td><td>s 19</td><td class="r">As entered</td></tr>
+            <tr><td>HRA exemption</td><td>s 11 read with Rule</td><td class="r">As entered</td></tr>
+            <tr><td>80C — PF, PPF, ELSS, life insurance, tuition</td><td>s 123</td><td class="r">₹1,50,000</td></tr>
+            <tr><td>80D — health insurance</td><td>s 126</td><td class="r">₹1,00,000</td></tr>
+            <tr><td>80CCD(1B) — own NPS</td><td>s 124</td><td class="r">₹50,000</td></tr>
+            <tr><td>Home-loan interest, self-occupied</td><td>s 22</td><td class="r">₹2,00,000</td></tr>
+            <tr><td>Employer NPS</td><td>s 124</td><td class="r">14% of basic (both regimes)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Section numbers are the 2025 Act equivalents; payroll and Form 16 may still print 80C, 80D and 24(b). The mapping is in the table below.</p>
+      <h3>Old section → new section</h3>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>1961 Act</th><th>2025 Act</th><th>What it is</th></tr></thead>
+          <tbody>
+            <tr><td>115BAC</td><td>202</td><td>Default (new) regime</td></tr>
+            <tr><td>87A</td><td>156</td><td>Rebate</td></tr>
+            <tr><td>16</td><td>19</td><td>Salary deductions, standard deduction</td></tr>
+            <tr><td>80CCD(2)</td><td>124</td><td>Employer NPS</td></tr>
+            <tr><td>111A</td><td>196</td><td>Short-term capital gains, listed equity</td></tr>
+            <tr><td>112A</td><td>198</td><td>Long-term capital gains, listed equity</td></tr>
+            <tr><td>44AD / 44ADA / 44AE</td><td>58</td><td>Presumptive business income</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn"><span class="ci">⚠️</span><span><b>Watch the surcharge cliff.</b> Above ₹50 lakh, ₹1 crore and ₹2 crore, surcharge jumps by 5–10 percentage points. Marginal relief softens the jump but does not remove it, and the 37% top rate above ₹5 crore applies only in the opt-out regime — the default regime is capped at 25%.</span></div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2>Questions people ask in December</h2>
+    <p class="sub">Six months into the new Act, these are the ones that change the answer.</p>
+    <details><summary>My employer's payroll still says "115BAC". Which is right?</summary><p>Both. The provision is now section 202 of the Income-tax Act, 2025; 115BAC was its number in the 1961 Act, which was repealed on 1 April 2026. Payroll software and Form 16 often keep the old label for one more cycle. The numbers that matter — slabs, rebate, standard deduction — are the same in the Finance Act, 2026.</p></details>
+    <details><summary>I have business income. Can I keep switching regimes?</summary><p>No. A taxpayer with business or professional income can opt out of the default regime, but can return to the default regime only once. Salaried taxpayers without business income choose every year through the employer declaration, and can change their mind in the return.</p></details>
+    <details><summary>Is the ₹75,000 standard deduction available to pensioners?</summary><p>Yes. Section 19 applies it to salary and pension income computed under the default regime, capped at the amount of that income.</p></details>
+    <details><summary>Why is my tax higher than my colleague's at the same salary?</summary><p>Usually the state of professional tax, the basic-salary share that caps employer NPS, or a declaration you have not submitted. The default regime does not care about 80C or HRA, so a colleague with a large home loan and PF may still pay more than you unless they opt out.</p></details>
+    <details><summary>Does the ₹12,00,000 rebate apply to capital gains?</summary><p>No. The rebate is limited to tax on income taxed at the section 202 rates. Tax on special-rate income — listed-equity gains under sections 196 and 198, for example — is not covered, and this calculator does not model it.</p></details>
+    <details><summary>What about the 4% cess?</summary><p>Health and education cess of 4% is charged on income tax plus surcharge, after rebate and marginal relief. Every total on this page includes it.</p></details>
+    <details><summary>Is this tax advice?</summary><p>No. It is a calculator built from the published Act and the Finance Act, 2026. Your assessing officer's computation, and any special-rate income or losses you have, can change the result.</p></details>
+  </section>
+
+  <section class="section" id="sources">
+    <div class="prose">
+      <h2>Sources and check date</h2>
+      <p class="small">All rates and limits on this page were checked on <b>4 December 2026</b> against the following official or primary sources. If a later Finance Act or notification changes them, the official text controls.</p>
+      <ul class="small">
+        <li><a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf" rel="noopener">Income-tax Act, 2025 (Act 30 of 2025) as amended by the Finance Act, 2026</a> — commencement 1 April 2026, section 202 slabs, section 156 rebate, section 19 standard deduction.</li>
+        <li><a href="https://www.incometaxindia.gov.in/w/threshold-limits-under-income-tax-act" rel="noopener">Income Tax Department — Threshold limits under the Income-tax Act (AY 2026-27)</a> — ₹4,00,000 exemption, ₹75,000/₹50,000 standard deduction, ₹60,000 rebate, ₹12,500 rebate.</li>
+        <li><a href="https://taxguru.in/income-tax-calculator/" rel="noopener">TaxGuru — Income Tax Calculator 2026-27 (updated 27 November 2026)</a> — confirmation that the Finance Act, 2026 kept the default-regime slabs unchanged and the marginal-relief mechanics.</li>
+        <li>Finance Act, 2026 — Part I-B rates for tax year 2026-27 and the opt-out slabs.</li>
+      </ul>
+      <p class="small">This page is general information, not tax, legal or financial advice. It does not handle capital gains, foreign income, losses, presumptive taxation or AMT.</p>
+    </div>
+  </section>
+
+  <div class="cta-card">
+    <h3>More free calculators from the lab</h3>
+    <p>Same rules: browser-only, no sign-up, the sources printed on the page.</p>
+    <div class="cta-actions">
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/b2b-calc/fba-carrier-claim-calculator.html">FBA &amp; carrier claim calculator</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/ie-calc/">Ireland MyFutureFund calculator</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/ca-calc/">Canada Airbnb s 67.7 calculator</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B calculators</a>
+    </div>
+    <p class="disclosure">Some links on this site are affiliate links. They do not change what you pay.</p>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>TaxYear Lab IN</h4>
+        <p class="foot-note">Free, browser-only calculators for Indian taxpayers. No accounts, no uploads, no data stored.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#calc">Old vs new regime calculator</a></li>
+          <li><a href="#slabs">2026-27 slab table</a></li>
+          <li><a href="#deductions">Opt-out deductions</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from the lab</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">All tools</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B Calc Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/taxcheck-kr/">TaxCheck KR</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ca-calc/">Maple STR Lab (CA)</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ie-calc/">FutureFund Lab (IE)</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 TaxYear Lab IN. General information only — not tax advice. Rates checked 4 December 2026 against the Income-tax Act, 2025 and the Finance Act, 2026. <a href="https://jwrkh0943-ctrl.github.io/privacy.html">Privacy</a> · <a href="privacy.html">Site privacy</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 2026-27 rate tables (Income-tax Act, 2025; Finance Act, 2026) ---------- */
+  var SLAB_NEW = [[400000,0],[800000,.05],[1200000,.10],[1600000,.15],[2000000,.20],[2400000,.25],[Infinity,.30]];
+  var SLAB_OLD_BASE = [[250000,0],[500000,.05],[1000000,.20],[Infinity,.30]];
+  var SLAB_OLD_60 = [[300000,0],[500000,.05],[1000000,.20],[Infinity,.30]];
+  var SLAB_OLD_80 = [[500000,0],[1000000,.20],[Infinity,.30]];
+  var CESS = .04;
+
+  function r2(x){ return Math.round((x + Number.EPSILON) * 100) / 100; }
+
+  function slabTax(ti, slabs) {
+    var tax = 0, prev = 0;
+    for (var i = 0; i < slabs.length; i++) {
+      var upTo = slabs[i][0], rate = slabs[i][1];
+      if (ti > prev) tax += (Math.min(ti, upTo) - prev) * rate;
+      prev = upTo;
+      if (ti <= upTo) break;
+    }
+    return tax;
+  }
+
+  function surRate(ti, regime) {
+    if (ti > 50000000) return regime === 'old' ? .37 : .25;
+    if (ti > 20000000) return .25;
+    if (ti > 10000000) return .15;
+    if (ti > 5000000) return .10;
+    return 0;
+  }
+
+  /* tax before cess, with rebate, surcharge and marginal relief */
+  function taxBeforeCess(ti, regime, age) {
+    var slabs = regime === 'new' ? SLAB_NEW
+      : (age === '80plus' ? SLAB_OLD_80 : age === '60to79' ? SLAB_OLD_60 : SLAB_OLD_BASE);
+    var base = slabTax(ti, slabs);
+
+    /* rebate s 156 */
+    if (regime === 'new') {
+      if (ti <= 1200000) base = Math.max(0, base - Math.min(base, 60000));
+      else if (ti <= 1270588) base = Math.min(base, ti - 1200000); /* marginal relief */
+    } else {
+      if (ti <= 500000) base = Math.max(0, base - Math.min(base, 12500));
+    }
+
+    /* surcharge with marginal relief at each threshold */
+    var thresholds = [5000000, 10000000, 20000000, 50000000];
+    var sr = surRate(ti, regime);
+    var sur = base * sr;
+    for (var i = 0; i < thresholds.length; i++) {
+      var T = thresholds[i];
+      if (ti > T) {
+        var baseAtT = slabTax(T, slabs);
+        var srAtT = surRate(T, regime);
+        var taxAtT = baseAtT * (1 + srAtT);
+        var cap = taxAtT + (ti - T);
+        if (base + sur > cap) sur = Math.max(0, cap - base);
+      }
+    }
+    return { base: base, sur: sur, total: base + sur, rate: sr };
+  }
+
+  function compute(inp) {
+    var out = {};
+    ['new','old'].forEach(function (regime) {
+      var salary = Math.max(0, inp.salary || 0);
+      var other = Math.max(0, inp.other || 0);
+      var std = 0;
+      if (inp.salaried) std = Math.min(salary, regime === 'new' ? 75000 : 50000);
+      var pt = inp.salaried ? Math.min(Math.max(0, inp.pt || 0), 2500) : 0;
+      var salaryAfterStd = Math.max(0, salary - std - pt);
+
+      var ded = 0;
+      var npsCap = inp.basic > 0 ? inp.basic * 0.14 : Infinity;
+      ded += Math.min(Math.max(0, inp.nps || 0), npsCap);
+      if (regime === 'old') {
+        ded += Math.min(Math.max(0, inp.c80c || 0), 150000);
+        ded += Math.min(Math.max(0, inp.c80d || 0), 100000);
+        ded += Math.min(Math.max(0, inp.hra || 0), salary);
+        ded += Math.min(Math.max(0, inp.homeloan || 0), 200000);
+        ded += Math.min(Math.max(0, inp.c80ccd1b || 0), 50000);
+        ded += Math.max(0, inp.otherded || 0);
+      }
+      var ti = Math.max(0, salaryAfterStd + other - ded);
+      var t = taxBeforeCess(ti, regime, inp.age);
+      var cess = t.total * CESS;
+      var totalTax = t.total + cess;
+      var incomeForRate = Math.max(ti, 1);
+      var slabs = regime === 'new' ? SLAB_NEW : (inp.age === '80plus' ? SLAB_OLD_80 : inp.age === '60to79' ? SLAB_OLD_60 : SLAB_OLD_BASE);
+      var sb = slabTax(ti, slabs);
+      var reb = regime === 'new'
+        ? (ti <= 1200000 ? Math.min(sb, 60000) : Math.max(0, sb - Math.min(sb, ti - 1200000)))
+        : (ti <= 500000 ? Math.min(sb, 12500) : 0);
+      out[regime] = {
+        std: std, pt: pt, salaryAfterStd: salaryAfterStd, ded: ded, ti: ti,
+        slab: sb,
+        rebate: reb,
+        sur: t.sur, surRate: t.rate, cess: cess, total: totalTax,
+        effective: totalTax / incomeForRate,
+        monthly: (salary + other - totalTax) / 12
+      };
+    });
+    out.winner = out.new.total <= out.old.total ? 'new' : 'old';
+    out.saving = Math.abs(out.new.total - out.old.total);
+    return out;
+  }
+
+  /* ---------- page wiring ---------- */
+  var $ = function (id) { return document.getElementById(id); };
+  var ids = ['salary','other','c80c','c80d','hra','homeloan','c80ccd1b','otherded','pt','nps','basic'];
+  var money = function (n) {
+    var v = Math.round(n);
+    return '₹' + v.toLocaleString('en-IN');
+  };
+  function val(id) { var n = parseFloat($(id).value); return isNaN(n) || n < 0 ? 0 : n; }
+
+  function readInputs() {
+    return {
+      salary: val('salary'), other: val('other'), age: $('age').value, salaried: $('salaried').checked,
+      c80c: val('c80c'), c80d: val('c80d'), hra: val('hra'), homeloan: val('homeloan'),
+      c80ccd1b: val('c80ccd1b'), otherded: val('otherded'), pt: val('pt'), nps: val('nps'), basic: val('basic')
+    };
+  }
+
+  function render() {
+    var inp = readInputs(), out = compute(inp);
+    var n = out.new, o = out.old;
+    $('kNew').textContent = money(n.total);
+    $('kOld').textContent = money(o.total);
+    $('kSave').textContent = money(out.saving);
+    $('kSave').className = out.saving > 0 ? 'pos' : '';
+    $('ansRegime').textContent = out.winner === 'new' ? 'Default regime' : 'Opt-out regime';
+    $('ansText').innerHTML = out.saving > 0
+      ? 'You keep <b>' + money(out.saving) + '</b> more this year by choosing the <b>' + (out.winner === 'new' ? 'default (new) regime' : 'opt-out (old) regime') + '</b>. Monthly difference: <b>' + money(out.saving / 12) + '</b>.'
+      : 'Both regimes produce the same tax at these numbers.';
+
+    $('bigTax').textContent = money(out.winner === 'new' ? n.total : o.total);
+    $('bigSub').textContent = 'under the ' + (out.winner === 'new' ? 'default (new)' : 'opt-out (old)') + ' regime, including 4% cess';
+    $('bigPill').textContent = out.winner === 'new' ? 'Section 202 regime wins' : 'Opt-out regime wins';
+    $('bigPill').className = 'rh-pill' + (out.winner === 'new' ? '' : ' is-late');
+
+    $('rSalaryNew').textContent = money(n.salaryAfterStd);
+    $('rSalaryOld').textContent = money(o.salaryAfterStd);
+    $('rDedNew').textContent = money(n.ded);
+    $('rDedOld').textContent = money(o.ded);
+    $('rTiNew').textContent = money(n.ti);
+    $('rTiOld').textContent = money(o.ti);
+    $('rSlabNew').textContent = money(n.slab);
+    $('rSlabOld').textContent = money(o.slab);
+    $('rRebNew').textContent = '−' + money(n.rebate);
+    $('rRebOld').textContent = '−' + money(o.rebate);
+    $('rSurNew').textContent = money(n.sur);
+    $('rSurOld').textContent = money(o.sur);
+    $('rCessNew').textContent = money(n.cess);
+    $('rCessOld').textContent = money(o.cess);
+    $('rTotNew').textContent = money(n.total);
+    $('rTotOld').textContent = money(o.total);
+    $('rEffNew').textContent = (n.effective * 100).toFixed(2) + '%';
+    $('rEffOld').textContent = (o.effective * 100).toFixed(2) + '%';
+    $('rMNew').textContent = money(n.monthly);
+    $('rMOld').textContent = money(o.monthly);
+    $('stdNote').textContent = inp.salaried ? '₹75,000 default / ₹50,000 opt-out' : 'not salaried — no standard deduction';
+
+    var msg = 'Marginal relief and the ₹60,000 rebate are applied automatically.';
+    if (n.ti > 1200000 && n.ti <= 1270588) msg = 'Total income is just above ₹12,00,000, so marginal relief caps the default-regime tax at the amount above ₹12,00,000.';
+    else if (inp.salary + inp.other > 5000000) msg = 'Surcharge applies above ₹50 lakh; marginal relief at each threshold is included, and the default regime is capped at 25%.';
+    else if (!inp.salaried) msg = 'No standard deduction because the salaried box is unchecked.';
+    $('reliefNote').textContent = msg;
+
+    window.__lastResult = out;
+    return out;
+  }
+
+  ids.forEach(function (id) { $(id).addEventListener('input', render); });
+  $('age').addEventListener('change', render);
+  $('salaried').addEventListener('change', render);
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.parentNode.getAttribute('data-target');
+      $(target).value = btn.getAttribute('data-v');
+      Array.prototype.forEach.call(btn.parentNode.children, function (b) { b.classList.remove('is-on'); });
+      btn.classList.add('is-on');
+      render();
+    });
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    var d = {salary:1800000, other:0, c80c:150000, c80d:25000, hra:0, homeloan:0, c80ccd1b:0, otherded:10000, pt:2400, nps:0, basic:0};
+    Object.keys(d).forEach(function (k) { $(k).value = d[k]; });
+    $('age').value = 'under60'; $('salaried').checked = true;
+    Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) { b.classList.toggle('is-on', b.getAttribute('data-v') === '1800000'); });
+    render();
+  });
+
+  $('copyBtn').addEventListener('click', function () {
+    var out = render(), n = out.new, o = out.old;
+    var lines = [
+      'Income-tax Act 2025 — tax year 2026-27',
+      'Salary: ' + money(readInputs().salary) + (readInputs().salaried ? ' (salaried)' : ''),
+      'Default regime (s 202): total income ' + money(n.ti) + ' → tax ' + money(n.total),
+      'Opt-out regime: total income ' + money(o.ti) + ' → tax ' + money(o.total),
+      'Better: ' + (out.winner === 'new' ? 'default regime' : 'opt-out regime') + ', saving ' + money(out.saving),
+      'Checked 4 Dec 2026 · jwrkh0943-ctrl.github.io/in-calc/'
+    ];
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        $('copyBtn').textContent = 'Copied';
+        setTimeout(function () { $('copyBtn').textContent = 'Copy my comparison'; }, 1800);
+      });
+    } else {
+      window.prompt('Copy this', text);
+    }
+  });
+
+  /* public hooks for testing */
+  window.INCalc = { compute: compute, taxBeforeCess: taxBeforeCess, slabTax: slabTax, surRate: surRate };
+
+  var q = new URLSearchParams(location.search);
+  if (q.get('salary')) $('salary').value = q.get('salary');
+  if (q.get('other')) $('other').value = q.get('other');
+  if (q.get('regime') === 'compare') { /* no-op, comparison is always shown */ }
+  if (q.get('age')) $('age').value = q.get('age');
+  if (q.get('nosal') === '1') $('salaried').checked = false;
+  ['c80c','c80d','hra','homeloan','c80ccd1b','otherded','pt','nps','basic'].forEach(function (k) {
+    if (q.get(k) !== null) $(k).value = q.get(k);
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chips .chip'), function (b) {
+    if (b.getAttribute('data-v') === $('salary').value) b.classList.add('is-on');
+  });
+  render();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="en"
+  data-report-target="#taxResult"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/b2b-calc/"
+  data-cta-label="More free calculators"
+  data-cta-note="No sign-up, browser-only"></script>
+</body>
+</html>
